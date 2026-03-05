@@ -90,12 +90,12 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.example" "\0"
-            VALUE "FileDescription", "act08" "\0"
+            VALUE "FileDescription", "templ" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
-            VALUE "InternalName", "act08" "\0"
+            VALUE "InternalName", "templ" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2026 com.example. All rights reserved." "\0"
-            VALUE "OriginalFilename", "act08.exe" "\0"
-            VALUE "ProductName", "act08" "\0"
+            VALUE "OriginalFilename", "templ.exe" "\0"
+            VALUE "ProductName", "templ" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

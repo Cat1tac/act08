@@ -9,8 +9,7 @@ class Folder {
     required this.timestamp,
   });
 
-  // Convert Folder object to Map for database operations
-  Map toMap() {
+  Map<String, dynamic> toMap() {
     return {
       'id': id,
       'folder_name': folderName,
@@ -18,8 +17,7 @@ class Folder {
     };
   }
 
-  // Create Folder object from Map (database query result)
-  factory Folder.fromMap(Map map) {
+  factory Folder.fromMap(Map<String, dynamic> map) {
     return Folder(
       id: map['id'],
       folderName: map['folder_name'],
@@ -27,7 +25,6 @@ class Folder {
     );
   }
 
-  // Create a copy with modified fields
   Folder copyWith({
     int? id,
     String? folderName,
@@ -41,7 +38,6 @@ class Folder {
   }
 
   @override
-  String toString() {
-    return 'Folder{id: $id, folderName: $folderName, timestamp: $timestamp}';
-  }
+  String toString() =>
+      'Folder{id: $id, folderName: $folderName, timestamp: $timestamp}';
 }

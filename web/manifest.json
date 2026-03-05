@@ -1,6 +1,6 @@
 {
-    "name": "act08",
-    "short_name": "act08",
+    "name": "templ",
+    "short_name": "templ",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
